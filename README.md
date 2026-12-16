@@ -1,4 +1,3 @@
-# .github
 <div align="center">
 
 <img src="https://github.com/Emirates-International-University.png" width="180" alt="Emirates International University Logo">
